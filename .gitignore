@@ -1,0 +1,16 @@
+# Installed packages and build output
+node_modules/
+dist/
+
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kubeconfig
+
+# Logs and system files
+*.log
+.DS_Store
+Thumbs.db

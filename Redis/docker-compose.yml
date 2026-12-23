@@ -1,0 +1,10 @@
+# A real Redis for the playground. Port 6390 so it never collides with a Redis you already run.
+services:
+  redis:
+    image: redis:8
+    container_name: learn-redis
+    ports: ["127.0.0.1:6390:6379"]
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory", "100mb", "--maxmemory-policy", "allkeys-lru"]
+    volumes: ["learn-redis-data:/data"]
+volumes:
+  learn-redis-data:
