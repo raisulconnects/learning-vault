@@ -1,0 +1,7 @@
+services:
+  course:
+    build: .
+    ports:
+      - "127.0.0.1:8088:8080"   # your computer : container. Only reachable from this machine.
+    mem_limit: 128m
+    restart: "no"
